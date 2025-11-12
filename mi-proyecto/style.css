@@ -1,0 +1,147 @@
+/* ==================================== */
+/* 1. VARIABLES Y ESTILOS GLOBALES */
+/* ==================================== */
+
+:root {
+    /* Paleta de Colores de Chambitas */
+    --chambitas-purple: #5E3391;       /* Color principal (Morado Intenso) */
+    --chambitas-dark: #2F1750;         /* Color de fondo oscuro (Navy/Morado oscuro) */
+    --chambitas-light-purple: #906DC7; /* Tono de morado más claro */
+    --chambitas-accent: #34D399;       /* Color de acento (verde/cian si es necesario) */
+    --chambitas-light-bg: #f8f9fa;     /* Fondo de cuerpo */
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: var(--chambitas-light-bg);
+    color: #333; /* Texto oscuro por defecto */
+}
+
+/* ==================================== */
+/* 2. BARRA DE NAVEGACIÓN Y HEADER */
+/* ==================================== */
+
+/* Estilo para la barra de navegación superior (Navbar) */
+.custom-navbar-bg {
+    background-color: var(--chambitas-dark) !important;
+}
+
+/* Estilo para el degradado del Header (Sección de Búsqueda) */
+.custom-gradient-bg {
+    background: linear-gradient(135deg, var(--chambitas-purple) 0%, var(--chambitas-dark) 100%);
+    /* Altura mínima para asegurar visibilidad */
+    min-height: 350px; 
+    display: flex;
+    align-items: center;
+}
+
+/* Estilo para la barra de búsqueda en el header */
+.custom-search-bar .form-control {
+    border-radius: 0.5rem 0 0 0.5rem;
+    padding: 0.75rem 1rem;
+    border: none;
+}
+
+.custom-search-bar .btn {
+    background-color: white;
+    color: var(--chambitas-purple);
+    border-radius: 0 0.5rem 0.5rem 0;
+    border: none;
+}
+
+/* ==================================== */
+/* 3. BOTONES Y COMPONENTES PRIMARIOS */
+/* ==================================== */
+
+/* Estilo para el botón principal (GET STARTED, PAY, HIRE, CREATE) */
+.custom-btn-primary {
+    background-color: var(--chambitas-purple) !important;
+    border-color: var(--chambitas-purple) !important;
+    color: white;
+}
+.custom-btn-primary:hover {
+    background-color: var(--chambitas-light-purple) !important;
+    border-color: var(--chambitas-light-purple) !important;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* ==================================== */
+/* 4. TARJETAS (CARDS) Y MODALES */
+/* ==================================== */
+
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #eee;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Sombra más marcada para el panel de "Precio/Orden" */
+.custom-card-shadow {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Estilo para la imagen dentro de la tarjeta de servicio */
+.card-body [alt*="logo design"],
+.card-body [alt*="service"] {
+    max-height: 150px;
+    width: 100%;
+    object-fit: cover;
+}
+
+/* Estilo para las etiquetas de keywords */
+.badge.bg-secondary {
+    background-color: #e9ecef !important;
+    color: #6c757d !important;
+    font-weight: 400;
+}
+
+/* Estilo para la imagen del servicio en detalle */
+.img-fluid.rounded {
+    max-height: 400px;
+    object-fit: cover;
+}
+
+/* ==================================== */
+/* 5. VENTANA DE PERFIL (PROFILE) */
+/* ==================================== */
+
+/* Estilo para el menú lateral (Sidebar) del perfil */
+.sidebar {
+    height: 100vh; /* Altura completa de la ventana */
+    padding-top: 2rem;
+}
+
+/* Estilo de navegación personalizada del perfil */
+.custom-profile-nav .nav-item {
+    padding: 0.25rem 0;
+}
+
+.custom-profile-nav .nav-link {
+    color: var(--chambitas-dark);
+    border-radius: 0.5rem;
+    padding: 0.75rem 1rem;
+    transition: all 0.2s ease;
+}
+
+.custom-profile-nav .nav-link.active, 
+.custom-profile-nav .nav-link:hover {
+    color: var(--chambitas-purple) !important;
+    font-weight: bold;
+    background-color: #f3e5ff; /* Tono muy claro de morado para el fondo */
+}
+
+/* Estilo para el icono de avatar en el perfil */
+.custom-profile-nav .fs-1 {
+    color: var(--chambitas-purple) !important;
+}
+
+/* Estilo para el contenido principal a la derecha del sidebar */
+main.col-lg-10 {
+    background-color: #ffffff;
+    min-height: 100vh;
+}
